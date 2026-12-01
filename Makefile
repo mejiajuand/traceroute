@@ -29,7 +29,7 @@ release: $(REL) $(SRC)
 	-U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=3 $(SRC) -o $(REL)/$(BIN)
 
 run:
-	./$(DBG)/$(BIN)
+	./$(DBG)/$(BIN) 127.0.0.1
 
 clean:
 	rm -f $(DBG)/$(BIN) $(REL)/$(BIN)
