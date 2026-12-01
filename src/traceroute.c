@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+#include "ip.h"
 #include "udp.h"
 
 void traceroute(const char[]);
