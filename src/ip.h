@@ -8,7 +8,7 @@ typedef struct {
 	uint8_t  ihl    : 4;
 	uint8_t  tos;
 	uint16_t len;
-	uint16_t ident;
+	uint16_t id;
 	uint8_t  flags  : 3;
 	uint16_t offset : 13;
 	uint8_t  ttl;
@@ -16,7 +16,8 @@ typedef struct {
 	uint16_t sum;
 	uint32_t src;
 	uint32_t dst;
-	void    *opt;
+	void    *opts;
+	void    *data;
 } ip;
 
 #endif  /* IP_H */
